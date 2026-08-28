@@ -1,0 +1,13 @@
+{
+  "name": "local-proxy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "本地大模型 API 转发代理 + 抓包排查面板（零依赖）",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
